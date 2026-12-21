@@ -820,9 +820,10 @@ CREATE INDEX IF NOT EXISTS idx_provider_freshness_updated_at
 // identities are unchanged.)
 // (236: reparse Copilot receipts and their following replies in place.)
 // (237: record direct skill uses and Copilot tool skill names in place.)
+// (238: retry partially decoded Antigravity CLI transcripts in place.)
 const (
 	codexUsageClassificationDataVersion = 204
-	dataVersion                         = 237
+	dataVersion                         = 238
 )
 
 const archiveOnlyVersionBase = 1 << 20
